@@ -63,7 +63,7 @@ I built related customer, order, and return tables and wrote queries for geograp
 
 ## Tools & Technical Skills
 
-**Professional tools:** Power BI · Advanced Microsoft Excel · Power Apps · Power Automate · SharePoint · SAP · Microsoft PowerPoint · Avaya Central Replay/ACR
+**Professional tools:** Power BI · Advanced Microsoft Excel · Power Apps · Power Automate · SharePoint · SAP · CallMiner (Call Monitoring) · Microsoft PowerPoint · Avaya Central Replay/ACR
 
 **Developing technical skills:** Software testing · Test case development · Defect reporting · Regression testing · SQL/MySQL · Python · Windows, macOS, and Linux · Virtual machines · Networking · IT troubleshooting
 
