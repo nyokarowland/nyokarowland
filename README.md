@@ -44,6 +44,8 @@ I built related customer, order, and return tables and wrote queries for geograp
 | [Virtualization & Cloud Recommendation](https://github.com/nyokarowland/operating-systems-and-virtualization/blob/main/cloud-architecture-recommendation.md) | Comparing control, cost, growth, and operational responsibilities for a delivery-company scenario |
 | [Network Design & Troubleshooting](https://github.com/nyokarowland/network-design-and-troubleshooting) | Planning branch connectivity, access controls, and a structured response to service interruptions |
 | [Python Text-Based Game](https://github.com/nyokarowland/python-text-based-game) | Translating navigation, inventory, and game rules into working program logic |
+| [Healthcare System Analysis and Test Planning](projects/healthcare-system-analysis-and-test-planning.md) | Translating patient-care workflows into requirements, implementation planning, and system test coverage |
+| [Healthcare IT Risk Management Plan](projects/healthcare-it-risk-management-plan.md) | Prioritizing cyber, operational, vendor, and regional risks with proposed controls and recovery objectives |
 | [Healthcare Check-In and Check-Out Requirements](projects/healthcare-check-in-check-out-requirements.md) | Documenting patient check-in and check-out workflows through UML use cases and specifications |
 | [Credit Union Cybersecurity Risk Review](projects/credit-union-cybersecurity-risk-review.md) | Evaluating a credit union’s security risk plan and recommending risk, recovery, compliance, and ethics improvements |
 
