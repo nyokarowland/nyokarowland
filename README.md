@@ -59,11 +59,13 @@ I built related customer, order, and return tables and wrote queries for geograp
 - Coaching and escalation management
 - Tier I/II/III technical support and troubleshooting for T1, DSL, PRI, VoIP, POTS, and email services
 - Cross-functional collaboration
+- CRM account access, verification, updates, and notes across quality and client-service roles
+- SharePoint use for company information, QA call tracking, and reporting dashboards
 - Current Ford quality work: part verification, visual and process checks, defect documentation, and QLS review of reported concerns
 
 ## Tools & Technical Skills
 
-**Professional tools:** Power BI · Advanced Microsoft Excel · Power Apps · Power Automate · SharePoint · SAP · CallMiner (Call Monitoring) · Microsoft PowerPoint · Avaya Central Replay/ACR
+**Professional tools:** Power BI · Advanced Microsoft Excel · Power Apps · Power Automate · SharePoint · CRM systems · SAP · CallMiner (Call Monitoring) · Microsoft PowerPoint · Avaya Central Replay/ACR
 
 **Developing technical skills:** Software testing · Test case development · Defect reporting · Regression testing · SQL/MySQL · Python · Windows, macOS, and Linux · Virtual machines · Networking · IT troubleshooting
 
